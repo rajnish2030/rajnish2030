@@ -1,5 +1,9 @@
-# 👋 Hi, I'm Rajnish Kumar
+<p align="center">
+  <img src="./assets/generated/galaxy-header.svg" width="100%">
+</p>
 
-## Software Engineer | Data Science | Machine Learning
+<h2 align="center">👋 Welcome to my GitHub</h2>
 
-Welcome to my GitHub profile 🚀
+<p align="center">
+  Software Engineer | Data Science | Machine Learning
+</p>
