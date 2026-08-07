@@ -1,1 +1,478 @@
+<svg width="1200" height="650"
+     viewBox="0 0 1200 650"
+     xmlns="http://www.w3.org/2000/svg">
 
+  <defs>
+
+    <!-- Background -->
+    <radialGradient id="space" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="45%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+
+    <!-- Centre glow -->
+    <radialGradient id="core">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="35%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+
+    <!-- Glow -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Strong glow -->
+    <filter id="bigGlow">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+  </defs>
+
+
+  <!-- ================================================= -->
+  <!-- BACKGROUND -->
+  <!-- ================================================= -->
+
+  <rect width="1200"
+        height="650"
+        fill="url(#space)"/>
+
+
+  <!-- ================================================= -->
+  <!-- STARS -->
+  <!-- ================================================= -->
+
+  <g fill="white">
+
+    <circle cx="70" cy="90" r="2"/>
+    <circle cx="140" cy="210" r="1.5"/>
+    <circle cx="210" cy="80" r="1"/>
+    <circle cx="290" cy="150" r="2"/>
+    <circle cx="370" cy="60" r="1.5"/>
+
+    <circle cx="450" cy="110" r="1"/>
+    <circle cx="520" cy="70" r="2"/>
+    <circle cx="680" cy="80" r="1.5"/>
+    <circle cx="760" cy="130" r="1"/>
+    <circle cx="850" cy="60" r="2"/>
+
+    <circle cx="940" cy="110" r="1"/>
+    <circle cx="1030" cy="70" r="2"/>
+    <circle cx="1120" cy="180" r="1.5"/>
+
+    <circle cx="90" cy="400" r="1.5"/>
+    <circle cx="170" cy="520" r="2"/>
+    <circle cx="260" cy="450" r="1"/>
+    <circle cx="350" cy="570" r="2"/>
+
+    <circle cx="470" cy="500" r="1.5"/>
+    <circle cx="740" cy="540" r="2"/>
+    <circle cx="830" cy="480" r="1"/>
+    <circle cx="930" cy="550" r="2"/>
+    <circle cx="1040" cy="450" r="1.5"/>
+    <circle cx="1130" cy="520" r="2"/>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- TITLE -->
+  <!-- ================================================= -->
+
+  <text x="600"
+        y="55"
+        text-anchor="middle"
+        fill="white"
+        font-size="36"
+        font-family="Arial"
+        font-weight="bold">
+
+    RAJNISH KUMAR
+
+  </text>
+
+
+  <text x="600"
+        y="85"
+        text-anchor="middle"
+        fill="#94a3b8"
+        font-size="17"
+        font-family="Arial">
+
+    Software Engineer • Data Science • Machine Learning
+
+  </text>
+
+
+  <!-- ================================================= -->
+  <!-- ORBIT SYSTEM -->
+  <!-- ================================================= -->
+
+  <g transform="translate(600 340)">
+
+    <!-- Outer orbit -->
+
+    <ellipse rx="430"
+             ry="170"
+             fill="none"
+             stroke="#2563eb"
+             stroke-width="2"
+             opacity="0.35">
+
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="0"
+        to="360"
+        dur="30s"
+        repeatCount="indefinite"/>
+
+    </ellipse>
+
+
+    <!-- Middle orbit -->
+
+    <ellipse rx="340"
+             ry="130"
+             fill="none"
+             stroke="#7c3aed"
+             stroke-width="2"
+             opacity="0.4">
+
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="360"
+        to="0"
+        dur="22s"
+        repeatCount="indefinite"/>
+
+    </ellipse>
+
+
+    <!-- Inner orbit -->
+
+    <ellipse rx="250"
+             ry="95"
+             fill="none"
+             stroke="#06b6d4"
+             stroke-width="1.5"
+             opacity="0.3"/>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- CONNECTION LINES -->
+  <!-- ================================================= -->
+
+  <g stroke="#3b82f6"
+     stroke-width="1"
+     opacity="0.35">
+
+    <line x1="600" y1="340" x2="185" y2="250"/>
+    <line x1="600" y1="340" x2="310" y2="505"/>
+    <line x1="600" y1="340" x2="890" y2="505"/>
+    <line x1="600" y1="340" x2="1015" y2="250"/>
+
+    <line x1="600" y1="340" x2="330" y2="180"/>
+    <line x1="600" y1="340" x2="870" y2="180"/>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- CENTRE GLOW -->
+  <!-- ================================================= -->
+
+  <circle cx="600"
+          cy="340"
+          r="120"
+          fill="#2563eb"
+          opacity="0.08"
+          filter="url(#bigGlow)"/>
+
+
+  <circle cx="600"
+          cy="340"
+          r="92"
+          fill="url(#core)"
+          stroke="#60a5fa"
+          stroke-width="3"
+          filter="url(#glow)">
+
+    <animate
+      attributeName="r"
+      values="92;98;92"
+      dur="3s"
+      repeatCount="indefinite"/>
+
+  </circle>
+
+
+  <!-- Centre text -->
+
+  <text x="600"
+        y="330"
+        text-anchor="middle"
+        fill="white"
+        font-size="28"
+        font-family="Arial"
+        font-weight="bold">
+
+    RAJNISH
+
+  </text>
+
+
+  <text x="600"
+        y="360"
+        text-anchor="middle"
+        fill="#dbeafe"
+        font-size="15"
+        font-family="Arial">
+
+    DEVELOPER
+
+  </text>
+
+
+  <!-- ================================================= -->
+  <!-- PYTHON -->
+  <!-- ================================================= -->
+
+  <g>
+
+    <circle cx="185"
+            cy="250"
+            r="52"
+            fill="#0f172a"
+            stroke="#3776AB"
+            stroke-width="3"
+            filter="url(#glow)"/>
+
+    <text x="185"
+          y="256"
+          text-anchor="middle"
+          fill="white"
+          font-size="18"
+          font-family="Arial"
+          font-weight="bold">
+
+      Python
+
+    </text>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- PANDAS -->
+  <!-- ================================================= -->
+
+  <g>
+
+    <circle cx="310"
+            cy="505"
+            r="52"
+            fill="#0f172a"
+            stroke="#150458"
+            stroke-width="3"
+            filter="url(#glow)"/>
+
+    <text x="310"
+          y="511"
+          text-anchor="middle"
+          fill="white"
+          font-size="18"
+          font-family="Arial"
+          font-weight="bold">
+
+      Pandas
+
+    </text>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- MACHINE LEARNING -->
+  <!-- ================================================= -->
+
+  <g>
+
+    <circle cx="890"
+            cy="505"
+            r="52"
+            fill="#0f172a"
+            stroke="#8b5cf6"
+            stroke-width="3"
+            filter="url(#glow)"/>
+
+    <text x="890"
+          y="500"
+          text-anchor="middle"
+          fill="white"
+          font-size="17"
+          font-family="Arial"
+          font-weight="bold">
+
+      Machine
+
+    </text>
+
+    <text x="890"
+          y="521"
+          text-anchor="middle"
+          fill="#c4b5fd"
+          font-size="14"
+          font-family="Arial">
+
+      Learning
+
+    </text>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- FASTAPI -->
+  <!-- ================================================= -->
+
+  <g>
+
+    <circle cx="1015"
+            cy="250"
+            r="52"
+            fill="#0f172a"
+            stroke="#009688"
+            stroke-width="3"
+            filter="url(#glow)"/>
+
+    <text x="1015"
+          y="256"
+          text-anchor="middle"
+          fill="white"
+          font-size="18"
+          font-family="Arial"
+          font-weight="bold">
+
+      FastAPI
+
+    </text>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- NUMPY -->
+  <!-- ================================================= -->
+
+  <g>
+
+    <circle cx="330"
+            cy="180"
+            r="48"
+            fill="#0f172a"
+            stroke="#4dabcf"
+            stroke-width="3"
+            filter="url(#glow)"/>
+
+    <text x="330"
+          y="186"
+          text-anchor="middle"
+          fill="white"
+          font-size="18"
+          font-family="Arial"
+          font-weight="bold">
+
+      NumPy
+
+    </text>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- .NET -->
+  <!-- ================================================= -->
+
+  <g>
+
+    <circle cx="870"
+            cy="180"
+            r="48"
+            fill="#0f172a"
+            stroke="#512BD4"
+            stroke-width="3"
+            filter="url(#glow)"/>
+
+    <text x="870"
+          y="186"
+          text-anchor="middle"
+          fill="white"
+          font-size="18"
+          font-family="Arial"
+          font-weight="bold">
+
+      .NET
+
+    </text>
+
+  </g>
+
+
+  <!-- ================================================= -->
+  <!-- MOVING PARTICLES -->
+  <!-- ================================================= -->
+
+  <circle r="5"
+          fill="#60a5fa"
+          filter="url(#glow)">
+
+    <animateMotion
+      dur="8s"
+      repeatCount="indefinite"
+      path="M170,340 C250,100 950,100 1030,340 C950,580 250,580 170,340"/>
+
+  </circle>
+
+
+  <circle r="4"
+          fill="#a78bfa"
+          filter="url(#glow)">
+
+    <animateMotion
+      dur="11s"
+      repeatCount="indefinite"
+      path="M300,180 C500,50 850,100 900,340 C850,550 400,600 300,180"/>
+
+  </circle>
+
+
+  <!-- ================================================= -->
+  <!-- FOOTER -->
+  <!-- ================================================= -->
+
+  <text x="600"
+        y="625"
+        text-anchor="middle"
+        fill="#64748b"
+        font-size="15"
+        font-family="Arial">
+
+    Building intelligent solutions with Python • ML • APIs • .NET
+
+  </text>
+
+</svg>
