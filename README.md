@@ -5,5 +5,5 @@
 <h2 align="center">👋 Welcome to my GitHub</h2>
 
 <p align="center">
-  Software Engineer | Data Science | Machine Learning
+  Software Engineer | Data Science | AI-ML Developer
 </p>
